@@ -24,11 +24,64 @@
 </nav>
   </header> 
   <main>
+    <nav aria-label="Fil d'Ariane" class="breadcrumb">
+  <ol>
+    <li><a href="/">Accueil</a></li>
+    <li><span aria-current="page">Les sorties</span></li>
+  </ol>
+</nav>
 
+    <div>
+        <h1>Les sorties du printemps</h1>
+        <p> Rendez-vous sur le parking de la Maison des associations, sauf mention contraire. Covoiturage organisé au départ.</p>
+    </div>
+    <section>
+        <form action="filters">
+            <h2>Filtrer les sorties</h2>
+            <label for="niveau">Niveau</label>
+            <select id="niveau" name="niveau">
+                <option value="tous">tous</option>
+                <option value="facile">Facile</option>
+                <option value="moyen">Moyen</option>
+                <option value="sportif">Sportif</option>
+            </select>
+            <label for="mois">Mois</label>
+            <select name="mois" id="mois">
+                <option value="tous">Tous les mois</option>
+                <option value="mars">Mars 2027</option>
+                <option value="avril">Avril 2027</option>
+                <option value="mai">Mai 2027</option>
+            </select>
+        </form>
+    </section>
+    <section>
+        <h2>6 sorties ce printemps</h2>
+         <article>
+            <img src="medias/item-1-les-cretes-du-lomont.jpg" alt="une crête boisée, vue sur une vallée">
+            <h3>Les crêtes du Lomont</h3>
+            <span class="badge">Moyen</span>
+            <p>Dim. 7 mars · 9 h</p>
+            <p>14 km · 520 m de dénivelé</p>
+        </article>
+        <article>
+            <img src="medias/item-2-raquettes.jpg" alt="des randonneurs en raquettes dans la neige">
+            <h3>Raquettes au Ballon d’Alsace</h3>
+            <span class="badge">Moyen</span>
+            <p>Dim. 14 mars · 8 h 30</p>
+            <p>9 km · 350 m de dénivelé</p>
+        </article>
+        <article>
+            <img src="medias/item-3-le-tour-des-etangs.jpg" alt="un étang bordé d’arbres au printemps">
+            <h3>Le tour des étangs</h3>
+            <span class="badge">Moyen</span>
+            <p>Sam. 10 avr. · 14 h</p>
+            <p>7 km · 80 m de dénivelé</p>
+        </article>
+    </section>
   </main>
   <footer>
-    <H2>Les Semelles du Lomont</H2>
-    <H3>Club de randonnée</H3>
+    <h2>Les Semelles du Lomont</h2>
+    <h3>Club de randonnée</h3>
         <p>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans
 permanence le vendredi, 18 h – 20 h
         </p>
