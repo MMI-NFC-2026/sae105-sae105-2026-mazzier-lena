@@ -3,16 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"> 
     <title>Les Crêtes-du-lomont</title>
 </head>
 <body>
 
+    <header>
     <ul>
         <a href="/index.html">
         <img src="/icône/logo.svg" alt="Les Semelles du Lomont"></a>
     </ul>
     Les Semelles du Lomont
-    <nav aria-label="Menu principal">
+    <button class="menu-toggle" type="button" popovertarget="menu-principal" popovertargetaction="toggle" aria-controls="menu-principal" aria-label="Afficher ou masquer le menu principal">
+      <img src="/icône/icône/menu.svg" alt="">
+    </button>
+    <nav id="menu-principal" popover="auto" aria-label="Menu principal">
   <ul>
     <li><a href="/sorties.html">Les sorties</a></li>
     <li><a href="/le-club.html">Le club</a></li>
