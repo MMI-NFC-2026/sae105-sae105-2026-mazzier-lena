@@ -7,98 +7,97 @@
     <title>Contact et adhésion</title>
 </head>
 <body>
-    <header>
-    <ul>
-        <a href="/index.html">
-        <img src="/icône/logo.svg" alt="Les Semelles du Lomont"></a>
-    </ul>
-    Les Semelles du Lomont
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="icône/logo.svg" alt="">
+      <span>Les Semelles du Lomont</span>
+    </a>
     <button class="menu-toggle" type="button" popovertarget="menu-principal" popovertargetaction="toggle" aria-controls="menu-principal" aria-label="Afficher ou masquer le menu principal">
-      <img src="/icône/icône/menu.svg" alt="">
+      <img src="icône/icône/menu.svg" alt="">
     </button>
     <nav id="menu-principal" popover="auto" aria-label="Menu principal">
-  <ul>
-    <li><a href="/sorties.html">Les sorties</a></li>
-    <li><a href="/le-club.html">Le club</a></li>
-    <li><a href="/contact.html">Contact et adhésion</a></li>
-    <li><a href="/mentions-legales.html">Mentions légales</a></li>
-  </ul>
-</nav>
-  </header> 
+      <ul>
+        <li><a href="sorties.html">Les sorties</a></li>
+        <li><a href="le-club.html">Le club</a></li>
+        <li><a href="contact.html" aria-current="page">Contact et adhésion</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main>
-    <nav aria-label="Fil d'Ariane" class="breadcrumb">
-  <ol>
-    <li><a href="/">Accueil</a></li>
-    <li><span aria-current="page">Contact et adhésion</span></li>
-  </ol>
-</nav>
-    <div>
-        <h1>Contact et adhésion</h1>
-        <p>Une question sur une sortie, le niveau demandé, l’adhésion ? Écrivez-nous, ou passez à la permanence du vendredi soir.</p>
-    </div>
-    <section>
-        <form action="/envoyer" method="post">
-    <div class="champ">
-      <label for="nom">Nom</label>
-      <input type="text" id="nom" name="nom" required>
-    </div>
+    <nav class="breadcrumb" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><span aria-current="page">Contact et adhésion</span></li>
+      </ol>
+    </nav>
 
-    <div class="champ">
-      <label for="email">Courriel</label>
-      <input type="email" id="email" name="email" required aria-describedby="Pour vous répondre — jamais transmis.">
-    </div>
+    <header class="page-intro">
+      <h1>Contact et adhésion</h1>
+      <p>Une question sur une sortie, le niveau demandé, l’adhésion ? Écrivez-nous, ou passez à la permanence du vendredi soir.</p>
+    </header>
 
-    <div class="champ">
-      <label for="telephone">Téléphone (facultatif)</label>
-      <input type="tel" id="telephone" name="telephone">
-    </div>
+    <div class="contact-layout">
+      <form class="contact-form" action="/envoyer" method="post">
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="name" required>
+        </div>
+        <div class="champ">
+          <label for="email">Courriel</label>
+          <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-aide" required>
+          <small id="email-aide">Pour vous répondre — jamais transmis.</small>
+        </div>
+        <div class="champ">
+          <label for="telephone">Téléphone (facultatif)</label>
+          <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+        </div>
+        <div class="champ">
+          <label for="objet">Objet</label>
+          <select id="objet" name="objet" required>
+            <option value="">Choisissez un objet</option>
+            <option value="inscription">Inscription à une sortie</option>
+            <option value="adhesion">Adhésion</option>
+            <option value="materiel">Prêt de matériel</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <div class="champ checkbox-field">
+          <input type="checkbox" id="conditions" name="conditions" required>
+          <label for="conditions">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+        </div>
+        <button type="submit">Envoyer le message</button>
+      </form>
 
-    <div class="champ">
-      <label for="Objet">Objet</label>
-      <select id="objet" name="objet">
-        <option value="inscription a une sortie">Inscription à une sortie</option>
-        <option value="adhésion">Adhésion</option>
-        <option value="pret de materiel">Prêt de matériel</option>
-        <option value="autre">Autre</option>
-        </select>
-    </div>
-
-    <div class="champ">
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="4" required></textarea>
-    </div>
-
-    <div>
-    <input type="checkbox" id="conditions" name="conditions"required>
-    <label for="conditions">J’accepte que mes données servent uniquement à traiter ma demande.></label>
-    </div>
-
-    <button type="submit">Envoyer le message</button>
-  </form>
-    </section>
-    <section>
+      <section class="info-panel">
         <h2>Nous trouver</h2>
-        <address>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</address>
-        <p>permanence le vendredi, 18 h – 20 h</p>
-        <p>contact@semelles-lomont.fr</p>
-        <p>03 53 01 00 44</p>
-        <img src="" alt="">
-    </section>
-
+        <address>Maison des associations,<br>12 rue des Forges,<br>25150 Pont-de-Roide-Vermondans</address>
+        <p>Permanence le vendredi, 18 h – 20 h</p>
+        <p><a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a></p>
+        <p><a href="tel:+33353010044">03 53 01 00 44</a></p>
+      </section>
+    </div>
   </main>
+
   <footer>
     <h2>Les Semelles du Lomont</h2>
     <h3>Club de randonnée</h3>
-        <p>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans
-permanence le vendredi, 18 h – 20 h
-        </p>
-    <p>Courriel : contact@semelles-lomont.fr</p>
-    <p>Téléphone : 03 53 01 00 44</p>
-    <p>Liens : </p>
+    <address>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans<br>
+      Permanence le vendredi, 18 h – 20 h<br>
+      Courriel : <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a><br>
+      Téléphone : <a href="tel:+33353010044">03 53 01 00 44</a>
+    </address>
+    <p>Liens :</p>
     <ul>
-        <li><a href="/sorties.html">Les sorties</a></li>
-        <li><a href="/contact.html">Contact et adhésion</a></li>
-        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+      <li><a href="sorties.html">Les sorties</a></li>
+      <li><a href="le-club.html">Le club</a></li>
+      <li><a href="contact.html">Contact et adhésion</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
     </ul>
 <p>© 2027 Les Semelles du Lomont — association loi 1901</p>
   </footer>  

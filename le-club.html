@@ -7,81 +7,90 @@
     <title>Le club</title>
 </head>
 <body>
-    <header>
-    <ul>
-        <a href="/index.html">
-        <img src="/icône/logo.svg" alt="Les Semelles du Lomont"></a>
-    </ul>
-    Les Semelles du Lomont
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="icône/logo.svg" alt="">
+      <span>Les Semelles du Lomont</span>
+    </a>
     <button class="menu-toggle" type="button" popovertarget="menu-principal" popovertargetaction="toggle" aria-controls="menu-principal" aria-label="Afficher ou masquer le menu principal">
-      <img src="/icône/icône/menu.svg" alt="">
+      <img src="icône/icône/menu.svg" alt="">
     </button>
     <nav id="menu-principal" popover="auto" aria-label="Menu principal">
-  <ul>
-    <li><a href="/sorties.html">Les sorties</a></li>
-    <li><a href="/le-club.html">Le club</a></li>
-    <li><a href="/contact.html">Contact et adhésion</a></li>
-    <li><a href="/mentions-legales.html">Mentions légales</a></li>
-  </ul>
-</nav>
-  </header> 
+      <ul>
+        <li><a href="sorties.html">Les sorties</a></li>
+        <li><a href="le-club.html" aria-current="page">Le club</a></li>
+        <li><a href="contact.html">Contact et adhésion</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main>
-    <nav aria-label="Fil d'Ariane" class="breadcrumb">
-  <ol>
-    <li><a href="/">Accueil</a></li>
-    <li><span aria-current="page">Le club</span></li>
-  </ol>
-</nav>
+    <nav class="breadcrumb" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><span aria-current="page">Le club</span></li>
+      </ol>
+    </nav>
 
-    <div>
-        <h1>Le club</h1>
-        <p> Fondé en 1987, le club compte 180 adhérents de 16 à 82 ans et propose une soixantaine de sorties par an, de la balade du samedi au séjour en montagne.</p>
-        <vidéo src="/medias/vidéo club.mp4" alt="Une sortie sur les crêtes"></video>
-    </div>
-    <section>
-        <h2>Notre histoire</h2>
-        <p>Le club est né d’un groupe de collègues de l’usine qui marchaient le dimanche matin sur le Lomont. Ils ont balisé leurs premiers sentiers avec des pots de peinture achetés en commun.</p>
-        <p>Aujourd’hui, douze animateurs bénévoles encadrent les sorties, le club entretient 40 km de sentiers balisés et organise chaque été une semaine de randonnée en montagne.</p>
-    </section>
-    <section>
-        <p>« On ne vient pas pour aller vite. On vient pour arriver ensemble. »</p>
-        <p>— Pierre Jacquot, animateur depuis 1995</p>
-    </section>
-    <section>
-        <h2>L'équipe</h2>
-        <ul>
-        <li>
-            <p>Fatou Diallo</p>
-            <p>Présidente</p>
-        </li>
-        <li>
-        <p>Pierre Jacquot</p>
-        <p>Animateur</p>
-        </li>
-        <li>
-        <p>Romain Bobillier</p>
-        <p>Responsable des sentiers</p>
-        </li>
-        </ul>
-    </section>
-    <section>
-        <h2>Nos partenaires</h2>
+    <header class="page-intro">
+      <h1>Le club</h1>
+      <p>Fondé en 1987, le club compte 180 adhérents de 16 à 82 ans et propose une soixantaine de sorties par an, de la balade du samedi au séjour en montagne.</p>
+    </header>
 
+    <figure class="video-club">
+      <video controls preload="metadata" poster="medias/accroche.jpg" aria-label="Une sortie sur les crêtes">
+        <source src="medias/vidéo club.mp4" type="video/mp4">
+        Votre navigateur ne prend pas en charge la lecture de cette vidéo.
+      </video>
+      <figcaption>Une sortie sur les crêtes — 1 min 30.</figcaption>
+    </figure>
+
+    <section class="histoire">
+      <h2>Notre histoire</h2>
+      <p>Le club est né d’un groupe de collègues de l’usine qui marchaient le dimanche matin sur le Lomont. Ils ont balisé leurs premiers sentiers avec des pots de peinture achetés en commun.</p>
+      <p>Aujourd’hui, douze animateurs bénévoles encadrent les sorties, le club entretient 40 km de sentiers balisés et organise chaque été une semaine de randonnée en montagne.</p>
+    </section>
+
+    <blockquote>
+      <p>«&nbsp;On ne vient pas pour aller vite. On vient pour arriver ensemble.&nbsp;»</p>
+      <p>— Pierre Jacquot, animateur depuis 1995</p>
+    </blockquote>
+
+    <section class="equipe">
+      <h2>L’équipe</h2>
+      <ul>
+        <li><h3>Fatou Diallo</h3><p>Présidente</p></li>
+        <li><h3>Pierre Jacquot</h3><p>Animateur</p></li>
+        <li><h3>Romain Bobillier</h3><p>Responsable des sentiers</p></li>
+      </ul>
+    </section>
+
+    <section class="partenaires">
+      <h2>Nos partenaires</h2>
+      <ul>
+        <li>Sports Montagne 25</li>
+        <li>Les Gîtes des Crêtes</li>
+        <li>Pharmacie de la Vallée</li>
+        <li>Office de tourisme du Lomont</li>
+      </ul>
     </section>
   </main>
+
   <footer>
     <h2>Les Semelles du Lomont</h2>
     <h3>Club de randonnée</h3>
-        <p>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans
-permanence le vendredi, 18 h – 20 h
-        </p>
-    <p>Courriel : contact@semelles-lomont.fr</p>
-    <p>Téléphone : 03 53 01 00 44</p>
-    <p>Liens : </p>
+    <address>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans<br>
+      Permanence le vendredi, 18 h – 20 h<br>
+      Courriel : <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a><br>
+      Téléphone : <a href="tel:+33353010044">03 53 01 00 44</a>
+    </address>
+    <p>Liens :</p>
     <ul>
-        <li><a href="/sorties.html">Les sorties</a></li>
-        <li><a href="/contact.html">Contact et adhésion</a></li>
-        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+      <li><a href="sorties.html">Les sorties</a></li>
+      <li><a href="le-club.html">Le club</a></li>
+      <li><a href="contact.html">Contact et adhésion</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
     </ul>
 <p>© 2027 Les Semelles du Lomont — association loi 1901</p>
   </footer>  

@@ -7,105 +7,110 @@
     <title>Les Crêtes-du-lomont</title>
 </head>
 <body>
-
-    <header>
-    <ul>
-        <a href="/index.html">
-        <img src="/icône/logo.svg" alt="Les Semelles du Lomont"></a>
-    </ul>
-    Les Semelles du Lomont
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="icône/logo.svg" alt="">
+      <span>Les Semelles du Lomont</span>
+    </a>
     <button class="menu-toggle" type="button" popovertarget="menu-principal" popovertargetaction="toggle" aria-controls="menu-principal" aria-label="Afficher ou masquer le menu principal">
-      <img src="/icône/icône/menu.svg" alt="">
+      <img src="icône/icône/menu.svg" alt="">
     </button>
     <nav id="menu-principal" popover="auto" aria-label="Menu principal">
-  <ul>
-    <li><a href="/sorties.html">Les sorties</a></li>
-    <li><a href="/le-club.html">Le club</a></li>
-    <li><a href="/contact.html">Contact et adhésion</a></li>
-    <li><a href="/mentions-legales.html">Mentions légales</a></li>
-  </ul>
-</nav>
-  </header> 
+      <ul>
+        <li><a href="sorties.html">Les sorties</a></li>
+        <li><a href="le-club.html">Le club</a></li>
+        <li><a href="contact.html">Contact et adhésion</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main>
-   <nav aria-label="Fil d'Ariane" class="breadcrumb">
-  <ol>
-    <li><a href="/">Accueil</a></li>
-    <li><a href="/sorties.html">Les sorties</a></li>
-    <li><span aria-current="page">Les crêtes du Lomont</span></li>
-  </ol>
-</nav>
+    <nav class="breadcrumb" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="sorties.html">Les sorties</a></li>
+        <li><span aria-current="page">Les crêtes du Lomont</span></li>
+      </ol>
+    </nav>
 
-<header>
+    <div class="fiche-layout">
+      <div class="fiche-principale">
+        <header class="fiche-intro">
+          <span class="niveau">Moyen</span>
+          <h1>Les crêtes du Lomont</h1>
+          <p>Une boucle sur la ligne de crête qui domine la vallée du Doubs, avec la vue sur les Alpes par temps clair. Un classique du club, magnifique au printemps, quand la forêt reverdit.</p>
+        </header>
 
-    <div>
-    <span class="niveau">Moyen</span>
-    <h1>Les crètes du Lomont</h1>
-    <p>Une boucle sur la ligne de crête qui domine la vallée du Doubs, avec la vue sur les Alpes par temps clair. Un classique du club, magnifique au printemps, quand la forêt reverdit.</p>
-    <img src="medias/item-1-les-cretes-du-lomont.jpg" alt="une crête boisée, vue sur une vallée" height="208" width="312"><figure><figcaption>Sur la crête, à mi-parcours : la vallée du Doubs en contrebas.</figcaption></figure>
-    <dl>
-        <dt>Date</dt>
-        <dd>dimanche 7 mars 2027, départ 9 h</dd>
-        <dt>Distance</dt>
-        <dd>14 km</dd>
-        <dt>Dénivelé</dt>
-        <dd>520 m</dd>
-        <dt>Durée</dt>
-        <dd>5 h, pause comprise</dd>
-        <dt>Niveau</dt>
-        <dd>moyen : bonne condition physique</dd>
-    </dl>
-    <a href="/contact.html">S'inscrire à cette sortie</a>    
-    </div>
-    
-    
-    <section>
-        <ul>
-            <h2>Le parcours</h2>
-            <li><p>Départ de Pont-de-Roide par le sentier des carrières</li>
-            <li>Montée régulière vers la crête : 300 m sur 3 km</li>
+        <figure class="fiche-photo">
+          <img src="medias/item-1-les-cretes-du-lomont.jpg" alt="Une crête boisée, vue sur une vallée." width="960" height="640">
+          <figcaption>Sur la crête, à mi-parcours&nbsp;: la vallée du Doubs en contrebas.</figcaption>
+        </figure>
+
+        <section class="infos-pratiques" aria-label="Informations pratiques">
+          <dl>
+            <div><dt>Date</dt><dd>dimanche 7 mars 2027, départ 9 h</dd></div>
+            <div><dt>Distance</dt><dd>14 km</dd></div>
+            <div><dt>Dénivelé</dt><dd>520 m</dd></div>
+            <div><dt>Durée</dt><dd>5 h, pause comprise</dd></div>
+            <div><dt>Niveau</dt><dd>moyen&nbsp;: bonne condition physique</dd></div>
+          </dl>
+          <a class="button" href="contact.html?objet=inscription">S’inscrire à cette sortie</a>
+        </section>
+
+        <section class="parcours">
+          <h2>Le parcours</h2>
+          <ul>
+            <li>Départ de Pont-de-Roide par le sentier des carrières</li>
+            <li>Montée régulière vers la crête&nbsp;: 300 m sur 3 km</li>
             <li>Pique-nique au belvédère, à l’abri du vent</li>
             <li>Retour par la forêt, en descente douce</li>
-        </ul>   
-    </section>
+          </ul>
+        </section>
 
-    <section>
-        <h2>À prévoir</h2>
-        <p>Chaussures de randonnée montantes, deux litres d’eau, un pique-nique, un coupe-vent et une couche chaude pour les pauses : en mars, la crête reste fraîche.</p>
-    </section>
+        <section class="a-prevoir">
+          <h2>À prévoir</h2>
+          <p>Chaussures de randonnée montantes, deux litres d’eau, un pique-nique, un coupe-vent et une couche chaude pour les pauses&nbsp;: en mars, la crête reste fraîche.</p>
+        </section>
 
-    <section>
-        <h2>En images</h2>
-        <img src="/medias/fiche-1-galerie-1.jpg" alt="" height="150" width="152" >
-        <img src="/medias/fiche-1-galerie-2.jpg" alt="" height="150" width="152">
-    </section>
+        <section class="galerie">
+          <h2>En images</h2>
+          <div>
+            <img src="medias/fiche-1-galerie-1.jpg" alt="Un groupe de randonneurs sur un sentier forestier." width="600" height="400">
+            <img src="medias/fiche-1-galerie-2.jpg" alt="Une pause pique-nique face à la vue." width="600" height="400">
+          </div>
+        </section>
+      </div>
 
-    <section>
-        <h2>Une autre sortie ?</h2>
-        <article>
-            <img src="/medias/item-2-raquettes.jpg" alt="des randonneurs en raquettes dans la neige" height="310" width="176">
-            <h3>Raquettes au Ballon d’Alsace</h3>
-            <span class="niveau">Moyen</span>
-            <p>Dim. 14 mars · 8 h 30</p>
-            <p>9 km · 350 m de dénivelé</p>
+      <aside class="fiche-laterale">
+        <h2>Une autre sortie ?</h2>
+        <article class="sortie-card">
+          <a href="raquettes-ballon-alsace.html"><img src="medias/item-2-raquettes.jpg" alt="Des randonneurs en raquettes dans la neige." width="310" height="176"></a>
+          <span class="niveau">Moyen</span>
+          <h3><a href="raquettes-ballon-alsace.html">Raquettes au Ballon d’Alsace</a></h3>
+          <p>Dim. 14 mars · 8 h 30</p>
+          <p>9 km · 350 m de dénivelé</p>
         </article>
-    </section>
-
+      </aside>
+    </div>
   </main>
+
   <footer>
     <h2>Les Semelles du Lomont</h2>
     <h3>Club de randonnée</h3>
-        <p>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans
-permanence le vendredi, 18 h – 20 h
-        </p>
-    <p>Courriel : contact@semelles-lomont.fr</p>
-    <p>Téléphone : 03 53 01 00 44</p>
-    <p>Liens : </p>
+    <address>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans<br>
+      Permanence le vendredi, 18 h – 20 h<br>
+      Courriel : <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a><br>
+      Téléphone : <a href="tel:+33353010044">03 53 01 00 44</a>
+    </address>
+    <p>Liens :</p>
     <ul>
-        <li><a href="/sorties.html">Les sorties</a></li>
-        <li><a href="/contact.html">Contact et adhésion</a></li>
-        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+      <li><a href="sorties.html">Les sorties</a></li>
+      <li><a href="le-club.html">Le club</a></li>
+      <li><a href="contact.html">Contact et adhésion</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
     </ul>
-<p>© 2027 Les Semelles du Lomont — association loi 1901</p>
-  </footer>  
+    <p>© 2027 Les Semelles du Lomont — association loi 1901</p>
+  </footer>
 </body>
 </html>
