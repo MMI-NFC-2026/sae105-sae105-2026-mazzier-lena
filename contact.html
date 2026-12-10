@@ -41,18 +41,22 @@
 
     <div class="champ">
       <label for="email">Courriel</label>
-      <input type="email" id="email" name="email" required>
+      <input type="email" id="email" name="email" required aria-describedby="Pour vous répondre — jamais transmis.">
     </div>
 
     <div class="champ">
       <label for="telephone">Téléphone (facultatif)</label>
-      <input type="number" id="telephone" name="telephone" required>
+      <input type="tel" id="telephone" name="telephone">
     </div>
 
     <div class="champ">
       <label for="Objet">Objet</label>
-      <textarea id="objet" name="objet" rows="1" required></textarea>
-      <p>Inscription à une sortie · Adhésion · Prêt de matériel · Autre</p>
+      <select id="objet" name="objet">
+        <option value="inscription a une sortie">Inscription à une sortie</option>
+        <option value="adhésion">Adhésion</option>
+        <option value="pret de materiel">Prêt de matériel</option>
+        <option value="autre">Autre</option>
+        </select>
     </div>
 
     <div class="champ">
@@ -61,20 +65,20 @@
     </div>
 
     <div>
-    <input type="checkbox" id="conditions" name="conditions">
-    <label for="conditions">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+    <input type="checkbox" id="conditions" name="conditions"required>
+    <label for="conditions">J’accepte que mes données servent uniquement à traiter ma demande.></label>
     </div>
 
-    <button type="submit">Envoyer</button>
+    <button type="submit">Envoyer le message</button>
   </form>
     </section>
     <section>
         <h2>Nous trouver</h2>
-        <p>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
+        <address>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</address>
         <p>permanence le vendredi, 18 h – 20 h</p>
         <p>contact@semelles-lomont.fr</p>
         <p>03 53 01 00 44</p>
-
+        <img src="" alt="">
     </section>
 
   </main>
