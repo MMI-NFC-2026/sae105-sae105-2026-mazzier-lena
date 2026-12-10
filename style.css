@@ -1,0 +1,39 @@
+/* Charte */
+:root {
+  /* Mode 1 */
+  /* color */
+  --couleur-bordure-footer: #f5ede3;
+  --couleur-couleur-v: #0a8f6a;
+  --couleur-couleur-principale: #f0d6bd;
+  --couleur-couleur-secondaire: #ffd166;
+  --couleur-couleur-tonique: #6a2bd9;
+  --couleur-fond-1: #ffead6;
+  --couleur-fond-2: #2a1e5c;
+  --couleur-typo-1: #1f1a33;
+  --couleur-typo-2: #554e66;
+  --couleur-typo-footer: #fffaf2;
+  /* number */
+  --espacement-espace: 1rem;
+  --espacement-espacement: 1.5rem;
+  --espacement-marge-inférieur-supérieur: 2rem;
+  --espacement-marge-inférieur: 3rem;
+  --rayon-image: 1.5rem;
+  --rayon-bloc: 20.8125rem;
+  --rayon-rubrique-et-cta: 62.4375rem;
+  --typo-contenu-rubrique: 0.875rem;
+  --typo-mentions-légale: 0.875rem;
+  --typo-rubrique: 0.875rem;
+  --typo-cta: 1.0625rem;
+  --typo-contenu: 1.0625rem;
+  --typo-légende: 1.0625rem;
+  --typo-h3: 1.3125rem;
+  --typo-header: 1.3125rem;
+  --typo-logo: 1.3125rem;
+  --typo-citation: 1.6875rem;
+  --typo-footer: 1.6875rem;
+  --typo-h2: 2.0625rem;
+  --typo-h1: 2.625rem;
+  /* string */
+  --typo-typo-1: Grandstander;
+  --typo-typo-2: Lexend;
+}
