@@ -543,7 +543,7 @@ article > .niveau {
   filter: brightness(0) invert(1);
 }
 
-.section-etapes > ul {
+.section-etapes > ol {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--espacement-espacement);
@@ -553,18 +553,21 @@ article > .niveau {
   counter-reset: etape;
 }
 
-.section-etapes > ul > li {
+.section-etapes > ol > li {
+  display: grid;
+  grid-template-columns: 2.8rem minmax(0, 1fr);
+  column-gap: var(--espacement-espace);
+  align-items: start;
   counter-increment: etape;
   padding: var(--espacement-espacement);
   border-radius: var(--rayon-image);
   background: var(--couleur-couleur-principale);
 }
 
-.section-etapes > ul > li::before {
+.section-etapes > ol > li::before {
   display: grid;
   width: 2.8rem;
   height: 2.8rem;
-  margin-bottom: 0.8rem;
   place-items: center;
   border-radius: 50%;
   background: var(--couleur-couleur-tonique);
@@ -574,10 +577,30 @@ article > .niveau {
   font-size: 1.4rem;
   font-weight: 800;
   transform: rotate(-8deg);
+  transition: transform 600ms ease, background-color 600ms ease, color 600ms ease;
 }
 
-.section-etapes > ul > li h3 {
+.section-etapes > ol > li:hover::before,
+.section-etapes > ol > li:focus-within::before {
+  background: var(--couleur-couleur-secondaire);
+  color: var(--couleur-typo-1);
+  transform: rotate(352deg);
+}
+
+.section-etapes > ol > li:focus-visible {
+  outline: 0.1875rem solid var(--couleur-couleur-v);
+  outline-offset: 0.2rem;
+}
+
+.section-etapes > ol > li h3 {
+  grid-column: 2;
+  grid-row: 1;
   margin-top: 0;
+}
+
+.section-etapes > ol > li p {
+  grid-column: 2;
+  grid-row: 2;
 }
 
 .adhesion,
@@ -919,7 +942,6 @@ blockquote p:last-child {
   font-weight: 400;
 }
 
-/* Fil d’Ariane et fiches de sortie */
 .breadcrumb {
   padding-block: var(--espacement-espace);
   color: var(--couleur-typo-2);
@@ -1159,7 +1181,7 @@ body > footer > p:last-child {
   main > .sorties-accueil,
   main > .grille-sorties,
   .niveaux,
-  .section-etapes > ul,
+  .section-etapes > ol,
   .equipe ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1212,7 +1234,7 @@ body > footer > p:last-child {
   main > .sorties-accueil,
   main > .grille-sorties,
   .niveaux,
-  .section-etapes > ul,
+  .section-etapes > ol,
   .equipe ul,
   .partenaires ul,
   .galerie > div,
@@ -1241,5 +1263,9 @@ body > footer > p:last-child {
   *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .section-etapes > ol > li::before {
+    transition: none !important;
   }
 }
