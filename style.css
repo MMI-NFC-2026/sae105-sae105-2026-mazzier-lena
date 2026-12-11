@@ -323,6 +323,54 @@ main h1 {
   margin-bottom: var(--espacement-espace);
 }
 
+.niveaux {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--espacement-espace);
+}
+
+.niveaux > h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.niveau-card {
+  padding: var(--espacement-espace);
+  border: 1px solid var(--couleur-couleur-principale);
+  border-radius: var(--rayon-image);
+  background: #fffaf2;
+  box-shadow: 0 0.35rem 1rem rgb(42 30 92 / 8%);
+}
+
+.niveau-card h3 {
+  margin: 0 0 0.9rem;
+  font-size: 1.15rem;
+}
+
+.niveau-card dl {
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+  margin: 0;
+}
+
+.niveau-card dt {
+  color: var(--couleur-typo-1);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.niveau-card dt img {
+  display: none;
+}
+
+.niveau-card dd {
+  margin-top: 0.1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
 main > .sorties-accueil,
 main > .grille-sorties {
   display: grid;
@@ -634,16 +682,35 @@ article > .niveau {
   border-radius: var(--rayon-image);
 }
 
+.infos-pratiques dl {
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+  margin: 0;
+}
+
 .infos-pratiques dl > div {
-  padding: 0.75rem;
-  border-radius: 0.65rem;
-  background: var(--couleur-fond-1);
+  padding: 0;
+  background: transparent;
 }
 
 .infos-pratiques dt {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
+  display: block;
+  color: var(--couleur-typo-1);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.infos-pratiques dt img {
+  display: none;
+}
+
+.infos-pratiques dd {
+  margin-top: 0.1rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.45;
 }
 
 .infos-pratiques .button {
@@ -975,9 +1042,14 @@ body > footer > p:last-child {
 
   main > .sorties-accueil,
   main > .grille-sorties,
+  .niveaux,
   .section-etapes > ul,
   .equipe ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .niveaux > h2 {
+    grid-column: 1 / -1;
   }
 
   .contact-layout,
@@ -1023,6 +1095,7 @@ body > footer > p:last-child {
 
   main > .sorties-accueil,
   main > .grille-sorties,
+  .niveaux,
   .section-etapes > ul,
   .equipe ul,
   .partenaires ul,
