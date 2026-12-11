@@ -366,6 +366,7 @@ main h1 {
 }
 
 .niveau-card dd {
+  color: var(--couleur-typo-2);
   margin-top: 0.1rem;
   font-size: 0.85rem;
   font-weight: 600;
@@ -966,7 +967,7 @@ form > div:has(> input[type="checkbox"]) {
   gap: 0.5rem;
 }
 
-/* Pied de page commun */
+
 body > footer {
   padding: 2.5rem max(1.25rem, calc((100% - 72rem) / 2));
   border-top: 0.4rem solid var(--couleur-bordure-footer);
