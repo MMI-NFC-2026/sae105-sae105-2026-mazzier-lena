@@ -404,7 +404,9 @@ main > .grille-sorties > h2 {
 .sorties-accueil {
     margin-top:var(--espacement-espace);
     background-color: var(--couleur-couleur-principale);
-    margin: var(--couleur-couleur-principale);
+    padding: var(--espacement-espacement);
+    border-radius: var(--rayon-image);
+    background: var(--couleur-couleur-principale);
     border-radius: var(--rayon-image);
 }
 
