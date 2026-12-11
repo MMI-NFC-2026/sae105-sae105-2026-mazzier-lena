@@ -785,93 +785,80 @@ article > .niveau {
   aspect-ratio: 3 / 2;
   border-radius: var(--rayon-image);
 }
-/**
- * Lightbox (sans JavaScript, avec :target)
- */
-
-/* Fermée par défaut */
 .lightbox {
-  display: none;
   position: fixed;
   inset: 0;
   z-index: 100;
+  display: none;
   align-items: center;
   justify-content: center;
   padding: 1rem;
 }
 
-/* Ouverte quand l'adresse se termine par son id (#photo-1…) */
-.lightbox:target {
+.lightbox.is-open {
   display: flex;
 }
 
-/* Le fond sombre est un lien : cliquer dessus ferme */
 .lightbox-fond {
   position: absolute;
   inset: 0;
-  background: rgb(0 0 0 / 0.85);
-}
-.lightbox:target .lightbox-fond {
-  animation: fondu 600ms;
-}
-@keyframes fondu {
-  from {
-    opacity: 0;
-  }
+  background: rgb(0 0 0 / 85%);
 }
 
 .lightbox figure {
   position: relative;
-  margin: 0;
+  width: fit-content;
   max-width: 95vw;
-}
-.lightbox:target figure {
-  animation: agrandit 600ms;
-}
-@keyframes agrandit {
-  from {
-    transform: scale(0.1);
-  }
+  margin: 0;
 }
 
 .lightbox img {
   display: block;
-  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-width: 95vw;
   max-height: 75vh;
   margin: 0 auto;
+  object-fit: contain;
 }
+
 .lightbox figcaption {
   margin-top: 0.5rem;
   color: #fff;
   text-align: center;
 }
 
-/* Les trois boutons (à habiller selon la maquette Figma) */
 .lightbox-precedente,
 .lightbox-suivante,
 .lightbox-fermer {
   position: absolute;
   z-index: 1;
   display: grid;
-  place-items: center;
   width: 3rem;
   height: 3rem;
+  place-items: center;
   border-radius: 50%;
   background: #fff;
   color: #000;
   font-size: 2rem;
   text-decoration: none;
 }
-.lightbox-precedente { left: 1rem; top: 50%; }
-.lightbox-suivante   { right: 1rem; top: 50%; }
-.lightbox-fermer     { right: 1rem; top: 1rem; }
 
-/* Respecte les personnes qui désactivent les animations */
-@media (prefers-reduced-motion: reduce) {
-  .lightbox:target .lightbox-fond,
-  .lightbox:target figure {
-    animation: none;
-  }
+.lightbox-precedente {
+  top: 50%;
+  left: 1rem;
+  transform: translateY(-50%);
+}
+
+.lightbox-suivante {
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+}
+
+.lightbox-fermer {
+  top: 1rem;
+  right: 1rem;
 }
 
 .fiche-laterale {
