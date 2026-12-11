@@ -169,7 +169,7 @@ body > header {
   align-items: center;
   gap: var(--espacement-espace);
   min-height: 5.5rem;
-  padding: 0.75rem max(1.25rem, calc((100% - 72rem) / 2));
+  padding: 0.75rem max(1.5rem, calc((100% - 72rem) / 2));
   border-bottom: 1px solid var(--couleur-couleur-principale);
   background: var(--couleur-fond-1);
   color: var(--couleur-typo-1);
@@ -255,7 +255,7 @@ body > header > nav[popover] a:hover {
 }
 
 main {
-  width: min(72rem, calc(100% - 2.5rem));
+  width: min(72rem, calc(100% - 3rem));
   min-height: 55vh;
   margin: 0 auto;
 }
@@ -266,6 +266,10 @@ main > section {
 
 .page-intro {
   padding-block: var(--espacement-marge-inférieur-supérieur);
+}
+
+main h1 {
+  margin-bottom: var(--espacement-espacement);
 }
 
 .page-intro > p {
@@ -280,7 +284,7 @@ main > section {
   align-items: center;
   gap: clamp(2rem, 6vw, 5rem);
   min-height: 34rem;
-  padding-block: 3.5rem;
+  padding-block: var(--espacement-marge-inférieur-supérieur);
 }
 
 .hero > div > p {
@@ -294,9 +298,8 @@ main > section {
   max-height: 31rem;
   aspect-ratio: 1.5;
   border: 0.5rem solid var(--couleur-bordure-footer);
-  border-radius: 48% 48% var(--rayon-image) var(--rayon-image);
+  border-radius: var(--rayon-image);
   box-shadow: 0 0.75rem 1.75rem rgb(42 30 92 / 14%);
-  transform: rotate(2deg);
 }
 
 .badge,
@@ -315,6 +318,11 @@ main > section {
   text-transform: uppercase;
 }
 
+.hero .badge,
+.fiche-intro > .niveau {
+  margin-bottom: var(--espacement-espace);
+}
+
 main > .sorties-accueil,
 main > .grille-sorties {
   display: grid;
@@ -328,6 +336,16 @@ main > .sorties-accueil > p,
 main > .sorties-accueil > a:last-child,
 main > .grille-sorties > h2 {
   grid-column: 1 / -1;
+}
+
+main > .sorties-accueil > h2,
+main > .sorties-accueil > p,
+main > .grille-sorties > h2 {
+  margin-bottom: 0;
+}
+
+main > section > h2 {
+  margin-bottom: var(--espacement-espacement);
 }
 
 article {
@@ -364,27 +382,79 @@ article > a:first-child {
   display: block;
 }
 
-article > h3,
-article > p,
-article > .badge,
-article > .niveau,
-article > a:not(:first-child) {
-  margin-right: 1rem;
-  margin-left: 1rem;
+.sortie-card {
+  padding-bottom: var(--espacement-espace);
 }
 
 article > h3 {
-  margin-top: 1rem;
+  margin: var(--espacement-espace) 1rem 0.5rem;
 }
 
 article > a:has(> h3) {
+  display: block;
+  margin: var(--espacement-espace) 1rem 0.5rem;
   color: var(--couleur-typo-1);
   text-decoration: none;
 }
 
+article > a:has(> h3) > h3 {
+  margin: 0;
+}
+
 article > p {
+  margin: 0.5rem 1rem;
   color: var(--couleur-typo-2);
   font-size: var(--typo-contenu-rubrique);
+}
+
+article > .badge,
+article > .niveau {
+  margin: 0.5rem 1rem;
+}
+
+.meta-sortie {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0.5rem 1rem;
+}
+
+.meta-sortie img,
+.infos-pratiques dt img,
+.icon-line img,
+.parcours li img,
+.info-hint img,
+.icon-title img,
+.filtres button img {
+  flex: 0 0 auto;
+  width: 1.25rem;
+  height: 1.25rem;
+  object-fit: contain;
+}
+
+.icon-title {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.info-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.info-hint img {
+  width: 1rem;
+  height: 1rem;
+}
+
+.filtres button {
+  gap: 0.5rem;
+}
+
+.filtres button img {
+  filter: brightness(0) invert(1);
 }
 
 .section-etapes > ul {
@@ -431,6 +501,10 @@ article > p {
   border: 1px solid var(--couleur-couleur-principale);
   border-radius: var(--rayon-image);
   background: #fffaf2;
+}
+
+.fiche-principale > section {
+  margin-block: var(--espacement-espacement);
 }
 
 .adhesion {
@@ -509,6 +583,17 @@ article > p {
   justify-self: start;
 }
 
+.icon-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin-block: 0.8rem;
+}
+
+.icon-line img {
+  margin-top: 0.15rem;
+}
+
 .info-panel {
   margin-top: var(--espacement-espacement);
 }
@@ -543,6 +628,9 @@ article > p {
 .fiche-photo img {
   width: 100%;
   max-height: 34rem;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center;
   border-radius: var(--rayon-image);
 }
 
@@ -552,16 +640,30 @@ article > p {
   background: var(--couleur-fond-1);
 }
 
+.infos-pratiques dt {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
 .infos-pratiques .button {
   margin-bottom: 0.5rem;
 }
 
 .parcours ul {
-  padding-left: 1.4rem;
+  padding: 0;
+  list-style: none;
 }
 
 .parcours li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
   margin-block: 0.5rem;
+}
+
+.parcours li img {
+  margin-top: 0.25rem;
 }
 
 .galerie > div {
@@ -767,6 +869,7 @@ button,
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.5rem;
   min-height: 2.9rem;
   padding: 0.7rem 1.25rem;
   border: 0;
@@ -858,10 +961,15 @@ body > footer > p:last-child {
 
   .hero {
     grid-template-columns: 1fr;
+    gap: var(--espacement-espacement);
     min-height: auto;
+    margin-top: 0;
+    margin-bottom: var(--espacement-espacement);
+    padding-block: var(--espacement-espace);
   }
 
   .hero img {
+    aspect-ratio: 1.5;
     max-height: 24rem;
   }
 
@@ -889,17 +997,20 @@ body > footer > p:last-child {
 
 @media (max-width: 520px) {
   body > header {
-    padding-inline: 0.75rem;
-    font-size: 1.05rem;
+    min-height: 4.5rem;
+    padding: 0.5rem 1.5rem;
+    flex-wrap: nowrap;
+    font-size: 0.95rem;
   }
 
   .brand img {
-    width: 2.65rem;
-    height: 2.65rem;
+    width: 2.1rem;
+    height: 2.1rem;
   }
 
   .brand {
-    font-size: 1rem;
+    gap: 0.5rem;
+    font-size: 0.9rem;
   }
 
   body > header > nav[popover] {
@@ -907,7 +1018,7 @@ body > footer > p:last-child {
   }
 
   main {
-    width: calc(100% - 1.5rem);
+    width: calc(100% - 3rem);
   }
 
   main > .sorties-accueil,
