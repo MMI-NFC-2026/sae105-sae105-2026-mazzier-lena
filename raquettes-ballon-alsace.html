@@ -43,11 +43,13 @@
         </header>
 
         <figure class="fiche-photo">
+          <a href="#photo-1" id="vignette-1">
           <img src="medias/item-2-raquettes.jpg" alt="Des randonneurs en raquettes dans la neige." width="312" height="208">
+          </a> 
           <figcaption>Sur les hauteurs du Ballon, après la forêt.</figcaption>
         </figure>
 
-        <section class="infos-pratiques" aria-label="Informations pratiques">
+        <section class="niveau-card" aria-label="Niveau card">
           <dl>
             <div><dt><img src="icône/icône/calendrier.svg" alt="">Date</dt><dd>dimanche 14 mars 2027, départ 8 h 30</dd></div>
             <div><dt><img src="icône/icône/fleche.svg" alt="">Distance</dt><dd>9 km</dd></div>
@@ -76,9 +78,13 @@
         <section class="galerie">
           <h2>En images</h2>
           <div>
+            <a href="#photo-2" id="vignette-2">
             <img src="medias/fiche-2-galerie-1.jpg" alt="Des traces de raquettes dans une forêt enneigée." width="150" height="152">
+            </a>
+            <a href="#photo-3" id="vignette-3">
             <img src="medias/fiche-2-galerie-2.jpg" alt="Un thermos et des gants posés sur la neige." width="150" height="152">
-          </div>
+            </a>
+        </div>
         </section>
       </div>
 
@@ -93,6 +99,36 @@
         </article>
       </aside>
     </div>
+    <div class="lightbox" id="photo-1" role="dialog" aria-label="Photo agrandie 1 sur 3">
+  <a class="lightbox-fond" href="#vignette-1" aria-label="Fermer"></a>
+  <figure>
+    <img src="medias/item-2-raquettes.jpg" alt="une crête boisée, vue sur une vallée">
+    <figcaption>Sur la crête, à mi-parcours: la vallée du Doubs en contrebas.</figcaption>
+  </figure>
+  <a class="lightbox-precedente" href="#photo-3" aria-label="Photo précédente">‹</a>
+  <a class="lightbox-suivante" href="#photo-2" aria-label="Photo suivante">›</a>
+  <a class="lightbox-fermer" href="#vignette-1" aria-label="Fermer">×</a>
+</div>
+
+<div class="lightbox" id="photo-2" role="dialog" aria-label="Photo agrandie 2 sur 3">
+  <a class="lightbox-fond" href="#vignette-2" aria-label="Fermer"></a>
+  <figure>
+    <img src="medias/fiche-2-galerie-1.jpg" alt="un groupe de randonneurs sur un sentier forestier">
+  </figure>
+  <a class="lightbox-precedente" href="#photo-1" aria-label="Photo précédente">‹</a>
+  <a class="lightbox-suivante" href="#photo-3" aria-label="Photo suivante">›</a>
+  <a class="lightbox-fermer" href="#vignette-2" aria-label="Fermer">×</a>
+</div>
+
+<div class="lightbox" id="photo-3" role="dialog" aria-label="Photo agrandie 3 sur 3">
+  <a class="lightbox-fond" href="#vignette-3" aria-label="Fermer"></a>
+  <figure>
+    <img src="medias/fiche-2-galerie-2.jpg" alt="une pause pique-nique face à la vue">
+  </figure>
+  <a class="lightbox-precedente" href="#photo-2" aria-label="Photo précédente">‹</a>
+  <a class="lightbox-suivante" href="#photo-1" aria-label="Photo suivante">›</a>
+  <a class="lightbox-fermer" href="#vignette-3" aria-label="Fermer">×</a>
+</div>
   </main>
 
   <footer>
