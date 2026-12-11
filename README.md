@@ -12,7 +12,7 @@
 
 - **Nom** : Lena MAZZIER
 - **Groupe** : Gr B2
-- **URL du site** :
+- **URL du site** : les-semelles-du-lomont.lenamazzier.fr
 - **URL Figma** : https://www.figma.com/design/vFHMHmyJG8f0paUt1sxZRE
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
