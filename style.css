@@ -401,6 +401,12 @@ main > .grille-sorties > h2 {
   scrollbar-color: var(--couleur-couleur-tonique) var(--couleur-fond-1);
   scrollbar-width: thin;
 }
+.sorties-accueil {
+    margin-top:var(--espacement-espace);
+    background-color: var(--couleur-couleur-principale);
+    margin: var(--couleur-couleur-principale);
+    border-radius: var(--rayon-image);
+}
 
 .carousel > .sortie-card {
   flex: 0 0 min(82%, 22rem);
